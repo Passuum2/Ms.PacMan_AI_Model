@@ -1,2 +1,2 @@
-# Ms.-Pac-Man-AI-Model
+# Ms.PacMan_AI_Model
 
