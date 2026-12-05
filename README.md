@@ -1,5 +1,21 @@
 # Ms. Pac-Man Reinforcement Learning Agent
 
+## TL;DR
+Rebuilt a DCQN baseline from a Udemy course into a DQN agent that learns to play Atari Ms. Pac-Man, then added a reward wrapper to encourage better strategy. After 800 episodes, averaged over 5 seeds, the Rewarded DQN scored 1013, compared with 886 for DQN and 467 for DCQN. That is roughly 11% human-normalized, so there is still plenty of room to improve.
+
+Average game score across 5 runs (± standard deviation):
+
+| Episodes | Course baseline (DCQN) | DQN | Rewarded DQN |
+|---|---|---|---|
+| 200 | 383 ± 106 | 514 ± 27 | 523 ± 44 |
+| 400 | 453 ± 105 | 715 ± 94 | 758 ± 35 |
+| 600 | 467 ± 43 | 807 ± 65 | 990 ± 101 |
+| 800 | 467 ± 74 | 886 ± 83 | 1013 ± 86 |
+
+![Scores over training for DQN, Rewarded DQN and DCQN](results/Graph.png)
+
+*(DCQN stops at 800 episodes)*
+
 ## Installation
 1. Clone the repository:
    ```bash
@@ -21,22 +37,6 @@
    pip install -r requirements.txt
    ```
 5. Open the notebook in Jupyter or Google Colab and run all cells.
-
-## TL;DR
-Rebuilt a DCQN baseline from a Udemy course into a DQN agent that learns to play Atari Ms. Pac-Man, then added a reward wrapper to encourage better strategy. After 800 episodes, averaged over 5 seeds, the Rewarded DQN scored 1013, compared with 886 for DQN and 467 for DCQN. That is roughly 11% human-normalized, so there is still plenty of room to improve.
-
-Average game score across 5 runs (± standard deviation):
-
-| Episodes | Course baseline (DCQN) | DQN | Rewarded DQN |
-|---|---|---|---|
-| 200 | 383 ± 106 | 514 ± 27 | 523 ± 44 |
-| 400 | 453 ± 105 | 715 ± 94 | 758 ± 35 |
-| 600 | 467 ± 43 | 807 ± 65 | 990 ± 101 |
-| 800 | 467 ± 74 | 886 ± 83 | 1013 ± 86 |
-
-![Scores over training for DQN, Rewarded DQN and DCQN](results/Graph.png)
-
-*(DCQN stops at 800 episodes)*
 
 ## Abstract
 This project tests whether changing the feedback an agent receives can help it learn Ms. Pac-Man. I compare three versions: the course baseline (DCQN), my rebuilt DQN, and the same DQN with a custom reward wrapper (Rewarded DQN). Built with PyTorch and Gymnasium.
