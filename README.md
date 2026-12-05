@@ -1,10 +1,5 @@
 # Ms. Pac-Man Reinforcement Learning Agent
 
-## What I Suspect Needs Improvement
-- **Reward-Wrapper Strategy:** The agent may be exploiting the pellet streak bonus by learning a fixed high-scoring route instead of reacting to the ghosts.
-- **More long runs:** repeat the 2000-episode test several times to see whether the wrapper's advantage lasts.
-- **Consistency:** scores still vary noticeably between runs.
-
 ## Installation
 1. Clone the repository:
    ```bash
@@ -82,7 +77,10 @@ One challenge was restructuring the code to work with a different learning algor
 ### Longer training
 ![Longer training run](results/Graph.png)
 
-This chart extends DQN and Rewarded DQN to 2000 episodes. It is separate from the 5-run averages above. The two DQN versions trade the lead along the way and finish close: 1324 (Rewarded) vs. 1252 (DQN).
+## What I Suspect Needs Improvement
+- **Reward-Wrapper Strategy:** The agent may be exploiting the pellet streak bonus by learning a fixed high-scoring route instead of reacting to the ghosts.
+- **More long runs:** repeat the 2000-episode test several times to see whether the wrapper's advantage lasts.
+- **Consistency:** scores still vary noticeably between runs.
 
 ## Credit
 - [Machine Learning A-Z [2026]: ML, DL, AI with AWS, Python & R](https://www.udemy.com/course/machinelearning/) (Udemy)
