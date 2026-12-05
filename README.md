@@ -12,7 +12,8 @@ Average game score across 5 runs (± standard deviation):
 | 600 | 467 ± 43 | 807 ± 65 | 990 ± 101 |
 | 800 | 467 ± 74 | 886 ± 83 | 1013 ± 86 |
 
-![Scores over training for DQN, Rewarded DQN and DCQN](results/graph.png)
+![Scores over training for DQN, Rewarded DQN and DCQN](results/Graph.png)
+
 *A separate, longer run than the 5-run averages in the table (DCQN stops at 800 episodes).*
 
 ## Abstract
@@ -46,6 +47,7 @@ The game's score tells the agent what earns points, but not much about *how* to 
 
 ### Longer training
 ![Longer training run](results/Graph.png)
+
 
 This chart extends DQN and Rewarded DQN to 2000 episodes. It is separate from the 5-run averages above. The two DQN versions trade the lead along the way and finish close: 1324 (Rewarded) vs. 1252 (DQN).
 
