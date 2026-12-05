@@ -45,7 +45,7 @@ The game's score tells the agent what earns points, but not much about *how* to 
 - Five runs is a small sample, so treat the size of the gap with caution.
 
 ### Longer training
-![Longer training run](results/graph.png)
+![Longer training run](results/Graph.png)
 
 This chart extends DQN and Rewarded DQN to 2000 episodes. It is separate from the 5-run averages above. The two DQN versions trade the lead along the way and finish close: 1324 (Rewarded) vs. 1252 (DQN).
 
